@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Je součet kladný?</title>
+</head>
+<body>
+    <p id="vysledek"></p>
+    <script>
+        let a = parseFloat(prompt("Zadejte první číslo:"));
+        let b = parseFloat(prompt("Zadejte druhé číslo:"));
+
+        if ( a + b > 0)
+    {
+        document.getElementById("vysledek").innerHTML = "Součet je kladný.";
+    }
+    else if ( a + b < 0)
+    {
+        document.getElementById("vysledek").innerHTML = "Součet je záporný.";
+    }
+    else
+    {
+        document.getElementById("vysledek").innerHTML = "Součet je nula.";
+    }
+
+    </script>
+
+
+</body>
+</html>

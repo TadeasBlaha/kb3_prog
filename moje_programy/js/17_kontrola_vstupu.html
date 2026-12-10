@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontrola vstupu</title>
+</head>
+<body>
+    <script>
+        let vek = Number(prompt("Zadej věk:"));
+
+        while (vek < 0 || vek > 120) {
+            vek = Number(prompt("Zadej věk znovu:"));
+        }
+
+        document.write("Věk: " + vek);
+    </script>
+</body>
+</html>

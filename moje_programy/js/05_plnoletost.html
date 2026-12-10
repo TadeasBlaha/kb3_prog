@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jsi dospělý?</title>
+</head>
+<body>
+    <p id="vysledek"></p>
+    <script>
+        let vek = Number(prompt("Zadejte vek:"));
+
+        if (vek >= 18) {
+            document.getElementById("vysledek").innerHTML = "Jsi dospělý.";
+        }
+
+        else if (vek < 18 && vek >= 0) {
+            document.getElementById("vysledek").innerHTML = "Jsi nezletilý.";
+        }
+
+        else {
+            document.getElementById("vysledek").innerHTML = "Zadal jsi neplatný věk.";
+        }
+
+    </script>
+ </body>
+</html>

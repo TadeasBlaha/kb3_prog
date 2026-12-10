@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeptej se uživatele na jméno a věk. 
+Pozdrav ho a řekni mu, kolik let mu zbývá do důchodu.</title>
+</head>
+<body>
+    <p id="vysledek"></p>
+    <script>
+        let jmeno = prompt("Zadejte jmeno:");
+        let vek = prompt("Zadejte věk:");
+        let zbyva = 65 - vek;
+        document.getElementById("vysledek").innerHTML = "Ahoj " + jmeno + ", do důchodu ti zbývá " + zbyva + " let.";
+    </script>
+</body>
+</html>

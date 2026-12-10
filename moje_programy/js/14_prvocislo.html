@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Prvočíslo</title>
+</head>
+<body>
+    <script>
+        let n = Number(prompt("Zadej celé číslo:"));
+        let prvocislo = true;
+
+        if (n < 2) {
+            prvocislo = false;
+        }
+
+        for (let i = 2; i < n; i++) {
+            if (n % i == 0) {
+                prvocislo = false;
+            }
+        }
+
+        if (prvocislo == true) {
+            document.write("Je prvočíslo");
+        } else {
+            document.write("Není prvočíslo");
+        }
+    </script>
+</body>
+</html>

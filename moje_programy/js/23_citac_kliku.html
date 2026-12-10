@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Čítač kliků</title>
+</head>
+<body>
+    <button onclick="pridat()">Klikni</button>
+    <p id="vysledek">0</p>
+
+    <script>
+        let pocet = 0;
+
+        function pridat() {
+            pocet++;
+
+            document.getElementById("vysledek").innerHTML = pocet;
+        }
+    </script>
+</body>
+</html>

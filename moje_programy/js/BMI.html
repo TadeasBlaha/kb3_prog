@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bmi</title>
+</head>
+<body>
+    <p id="vysledek"></p>
+    <script>
+        let vaha = parseFloat(prompt("Zadejte váhu v kg:"));
+        let vyska = parseFloat(prompt("Zadejte výšku v metrech:"));
+        let bmi = vaha / (vyska * vyska);
+
+        if (bmi < 18.5) {
+            document.getElementById("vysledek").innerHTML = "máte podváhu";
+        }
+        else if (bmi >= 18.5 && bmi < 25) {
+            document.getElementById("vysledek").innerHTML = "máte normální váhu";
+        }
+        else if (bmi >= 25 && bmi < 30) {
+            document.getElementById("vysledek").innerHTML = "máte nadváhu";
+        }
+        else {
+            document.getElementById("vysledek").innerHTML = "máte obezitu";
+        }
+
+    </script>
+</body>
+</html>
